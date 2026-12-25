@@ -1,0 +1,647 @@
+{
+  "version": "1.0",
+  "name": "FLINTTECH x402",
+  "description": "Pay-per-call API for AI agents: permit leads, contractor risk, license and screening data. USDC on Base via x402, no API key, no signup.",
+  "provider": {
+    "name": "IntelligenXX LLC dba FLINTTECH",
+    "url": "https://flinttech-x402.f1intt3ch.workers.dev"
+  },
+  "resources": [
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/leads",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.49"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Metro Permit Leads: live construction permits in 11 cities (US, Canada, Australia)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.39"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Contractor permit history (Minneapolis)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/audit",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.29"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Website & local presence audit"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/license",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.29"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Minnesota DLI license lookup by business name or number"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/leads/bundle",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "1.00"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Permit leads + contractor history + licenses + optional site audit ($1.00)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/gbp-audit",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.25"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Google Business Profile readiness audit of a business website ($0.25)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/screen/sanctions",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.05"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH Sanctions Screen"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/screen/exclusions",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.08"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH Counterparty Exclusion Screen"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/provider/check",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.08"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH Healthcare Provider Check"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/carrier",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.10"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH Motor Carrier Check"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/sec/events",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.05"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH SEC 8-K Event Feed"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/sec/insiders",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.10"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH SEC Insider Trades"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/recalls",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.03"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH FDA Recall Check"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/awards",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.05"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH Federal Awards Lookup"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/epa/facility",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.05"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH EPA Compliance Check"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/projects/early",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "1.50"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Large Minneapolis construction projects >= $1M ($1.50)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor/risk",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "1.50"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Contractor 0-100 risk score with explained factors ($1.50)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/property",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.75"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Hennepin County parcel, assessed value, sale and permits by address ($0.75)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/license/wa",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.20"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Washington L&I contractor license lookup by name, license or UBI ($0.20)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/trust/bundle",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "3.00"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTtrust Bundle: license + insurance + bond + permits + verdict ($3.00)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/license/or",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.20"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Oregon CCB contractor license lookup by name or license number ($0.20)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/still-open",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "9.99"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Still-Open Registry Snapshot: all still-open Minneapolis permits ($9.99)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/still-open/trade",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.99"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Still-Open Follow-Up List by Trade ($0.99)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/orphan-trades",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "4.99"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Orphan Trade List: still-open jobs by puller with unclaimed follow-on trades ($4.99)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/stalled",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "1.99"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Stalled Job List: aged, high-value still-open permits with no follow-on ($1.99)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/supplier-demand",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "4.99"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Supplier Demand Board: contractor permit-demand leaderboard ($4.99)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/license-lapse",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "1.99"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "MN License-Lapse Summary: baseline counts by type/status + 30/60/90-day expirations ($1.99)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/tx-elevator-expiry",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.99"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "TX Elevator Certificate Expiry Summary: units expiring in 30/60/90-day windows ($0.99)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/ca-liquor-status",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "1.99"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "CA Liquor Licence Status Summary: counts by status + 30/60/90-day expirations ($1.99)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/fmcsa-pending-cancellations",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "4.99"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FMCSA Pending Insurance Cancellations: live future-cancellation count + 25 soonest ($4.99)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor/history",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.50"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Dated contractor license/insurance/bond/score changes ($0.50)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/watchlist",
+      "method": "POST",
+      "price": {
+        "currency": "USD",
+        "amount": "0.50"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Create a contractor watchlist ($0.50 per contractor)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/watchlist/add",
+      "method": "POST",
+      "price": {
+        "currency": "USD",
+        "amount": "0.50"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Add a contractor to a watchlist ($0.50)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/watchlist/changes",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.10"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Watchlist changes since a date ($0.10)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/v1/audio/speech",
+      "method": "POST",
+      "price": {
+        "currency": "USD",
+        "amount": "0.01"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTvoice Speech (text-to-speech)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/v1/audio/transcriptions",
+      "method": "POST",
+      "price": {
+        "currency": "USD",
+        "amount": "0.05"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTvoice Transcription (speech-to-text)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/v1/images/generations",
+      "method": "POST",
+      "price": {
+        "currency": "USD",
+        "amount": "0.02"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTvoice Image"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/v1/chat/completions",
+      "method": "POST",
+      "price": {
+        "currency": "USD",
+        "amount": "0.005"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTinfer"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/report/business",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "2.00"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "One-call MN/WA contractor due-diligence report ($2.00)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/services/evidence-pack",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "39.00"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Evidence Pack: dated public-records evidence for one subject ($39)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/services/quick-check",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "350.00"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Quick Check: claim-by-claim verification of one subject ($350)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/services/readiness-review",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "750.00"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Readiness Review: ready / exposed / prioritized fixes for one subject ($750)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/services/fix-sprint",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "1500.00"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Fix Sprint: execution pack with work orders and verification checks ($1,500)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/report",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.05"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH Agentic Commerce Report"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/analyze",
+      "method": "POST",
+      "price": {
+        "currency": "USD",
+        "amount": "0.25"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH Custom Analysis"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/leads/bulk",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "1.00"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Metro Permit Leads bulk: up to 500 live permits (11 cities, US/Canada/Australia) for $1.00"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor/batch",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "1.00"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Contractor permit history for up to 10 names, GET variant ($1.00)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor/batch",
+      "method": "POST",
+      "price": {
+        "currency": "USD",
+        "amount": "1.00"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Contractor permit history for up to 10 names ($1.00)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/audit/batch",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.75"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Website & local presence audit for up to 10 URLs, GET variant ($0.75)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/audit/batch",
+      "method": "POST",
+      "price": {
+        "currency": "USD",
+        "amount": "0.75"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Website & local presence audit for up to 10 URLs ($0.75)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor/verify",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.15"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "Minnesota contractor check: DLI license + Minneapolis permit history"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/trust/contractor",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.20"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTtrust: 0-100 contractor trust score with explanation, license, permits, red flags ($0.20)"
+    },
+    {
+      "url": "https://flinttech-x402.f1intt3ch.workers.dev/premium",
+      "method": "GET",
+      "price": {
+        "currency": "USD",
+        "amount": "0.01"
+      },
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
+      "description": "FLINTTECH premium content"
+    }
+  ]
+}
