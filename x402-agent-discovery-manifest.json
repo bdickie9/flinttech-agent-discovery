@@ -17,7 +17,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Metro Permit Leads: live construction permits in 11 cities (US, Canada, Australia)"
+      "description": "Find fresh construction jobs to sell into: live building permits from official city open data in 11 cities (Minneapolis, Chicago, Austin, Seattle, San Francisco, New York, Los Angeles, Calgary, Edmonton, Vancouver, Melbourne), newest first; filter by city, type, date, status, minimum value or scope keyword."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor",
@@ -29,7 +29,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Contractor permit history (Minneapolis)"
+      "description": "Check how active a Minneapolis contractor is before hiring, partnering with or selling to them: look up by name and get permit count, total declared job value by trade, last permit date, 10 most recent permits, and MN DLI license status when matched."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/audit",
@@ -41,7 +41,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Website & local presence audit"
+      "description": "Audit a local business website before pitching, buying or fixing it: fetch the site live and get a 0-100 score, an issue list and checks for HTTPS, speed, title and meta, mobile, LocalBusiness schema, tap-to-call, Google Maps link, sitemap and security headers."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/license",
@@ -53,7 +53,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Minnesota DLI license lookup by business name or number"
+      "description": "Confirm a Minnesota business holds a valid license (KYB): search official MN DLI license records by business name or license number and get license type, status, active flag, issue and expiration dates, and enforcement-action flag."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/leads/bundle",
@@ -65,7 +65,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Permit leads + contractor history + licenses + optional site audit ($1.00)"
+      "description": "Get Minneapolis permit leads plus a vetted view of who is doing the work in one call: up to 50 live leads, permit history for the top 5 contractors on those leads, their MN DLI license records, and an optional website audit."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/gbp-audit",
@@ -77,7 +77,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Google Business Profile readiness audit of a business website ($0.25)"
+      "description": "Check whether a local business website is ready for Google Business Profile: fetch the site live and score on-site signals (LocalBusiness schema with NAP, hours, geo, areaServed, sameAs; Maps link; tap-to-call; HTTPS; mobile), returning a 0-100 score, missing signals and fix steps."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/screen/sanctions",
@@ -89,7 +89,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH Sanctions Screen"
+      "description": "Screen a counterparty against US sanctions before onboarding or paying: fuzzy-match a name (including aliases) or exact-match a crypto address against the US Treasury OFAC SDN and Consolidated non-SDN lists; returns matches with score, list, programs, aliases and addresses."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/screen/exclusions",
@@ -101,7 +101,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH Counterparty Exclusion Screen"
+      "description": "Screen a person or business for vendor onboarding, payouts or healthcare billing: one call checks OFAC SDN and Consolidated lists plus the HHS OIG exclusion list (LEIE); returns matches with scores, programs or exclusion type, dates and source publish dates."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/provider/check",
@@ -113,7 +113,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH Healthcare Provider Check"
+      "description": "Verify a healthcare provider before referral, billing or credentialing: look up by NPI, name or organization in the CMS NPPES registry (status, taxonomy, license, location) and flag any match on the HHS OIG exclusion list."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/carrier",
@@ -125,7 +125,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH Motor Carrier Check"
+      "description": "Vet a US trucking company before booking or paying it: look up by USDOT number or legal name in the FMCSA Company Census and get operating status, operation type, hazmat, power units, drivers, location, MCS-150 year and risk flags (inactive, outdated MCS-150, new entrant)."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/sec/events",
@@ -137,7 +137,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH SEC 8-K Event Feed"
+      "description": "Spot material events at a public company: get its recent SEC 8-K filings from EDGAR with item codes decoded into plain words and risk signals flagged (bankruptcy, cybersecurity incident, restatement, auditor change, delisting, impairment, change in control)."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/sec/insiders",
@@ -149,7 +149,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH SEC Insider Trades"
+      "description": "Track insider buying and selling at a public company: parse its latest SEC Form 4 filings from EDGAR into insider name and role, date, transaction type (open-market buy or sale, grant, exercise, tax withholding), shares, price, value and holdings after, plus open-market buy and sale totals."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/recalls",
@@ -161,7 +161,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH FDA Recall Check"
+      "description": "Check a firm's FDA recall history for supplier vetting or product safety: list every FDA food, drug and device recall for a firm from openFDA, newest first, with classification, status, product, reason and distribution, plus counts of Class I and ongoing recalls."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/awards",
@@ -173,7 +173,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH Federal Awards Lookup"
+      "description": "Research a company's federal contracts and grants for sales intel, KYB or competitor analysis: get a recipient's largest federal awards from USAspending.gov with award ID, amount, agency, dates, description and link."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/epa/facility",
@@ -185,7 +185,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH EPA Compliance Check"
+      "description": "Check a company's environmental compliance for ESG, supplier or site due diligence: get EPA ECHO facility records by company name with compliance status, significant-violation flag, quarters in noncompliance, enforcement actions and penalties over 5 years, and last inspection."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/projects/early",
@@ -197,7 +197,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Large Minneapolis construction projects >= $1M ($1.50)"
+      "description": "Find the biggest construction projects first: large live permits in Minneapolis (default), Calgary, Edmonton, Vancouver or Melbourne, defaulting to job value of $1M+ or 10+ new dwelling units, biggest first, with value, scope, units, address, parcel and applicant or GC."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor/risk",
@@ -209,7 +209,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Contractor 0-100 risk score with explained factors ($1.50)"
+      "description": "Underwrite or vet a Minnesota contractor (KYB): get a 0-100 risk score (higher = riskier) by business name with every factor explained, including MN DLI license status and enforcement flag, 24-month Minneapolis permit volume, value and recency, and name ambiguity."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/property",
@@ -221,7 +221,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Hennepin County parcel, assessed value, sale and permits by address ($0.75)"
+      "description": "Research a Hennepin County, MN property before bidding, lending or buying: by street address, get the parcel record (type, year built, lot size, assessed and taxable value, tax, last sale, tax delinquency) plus Minneapolis permit history at the address; individual owners are withheld."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/license/wa",
@@ -233,7 +233,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Washington L&I contractor license lookup by name, license or UBI ($0.20)"
+      "description": "Confirm a Washington contractor is registered, unexpired and not suspended (KYB): search official WA L&I contractor registration data by business name, license number or UBI and get license type, specialties, status and expiration."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/trust/bundle",
@@ -245,7 +245,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTtrust Bundle: license + insurance + bond + permits + verdict ($3.00)"
+      "description": "Clear a Washington contractor for a contract, bond, policy or loan in one call: license status, liability insurance, contractor bond, 24-month Seattle permit activity and suspension history, with trust and risk scores, pass/fail per check and a clear/review/decline verdict."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/license/or",
@@ -257,7 +257,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Oregon CCB contractor license lookup by name or license number ($0.20)"
+      "description": "Look up an Oregon contractor's license (KYB): search the official Oregon CCB active license list by business name or CCB license number and get status, expiration dates, bond and liability insurance on file, and workers' compensation."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/still-open",
@@ -269,7 +269,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Still-Open Registry Snapshot: all still-open Minneapolis permits ($9.99)"
+      "description": "Get every Minneapolis permit in the registry that is still open, with address, issue date, days open, category, scope, declared value, the contractor who pulled it and unclaimed follow-on trades. Frozen registry snapshot, data as of 2026-11-20 (city feed halted since)."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/still-open/trade",
@@ -281,7 +281,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Still-Open Follow-Up List by Trade ($0.99)"
+      "description": "Find still-open Minneapolis permits that need a specific follow-on trade (gutters-siding, exterior-finish, new-build, individual), for suppliers and subs selling that trade. Frozen registry snapshot, data as of 2026-11-20 (city feed halted since)."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/orphan-trades",
@@ -293,7 +293,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Orphan Trade List: still-open jobs by puller with unclaimed follow-on trades ($4.99)"
+      "description": "Find unclaimed follow-on trade work: still-open Minneapolis jobs grouped by the contractor who pulled the permit, each with the follow-on trades that have no later permit at the address. Frozen registry snapshot, data as of 2026-11-20 (city feed halted since)."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/stalled",
@@ -305,7 +305,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Stalled Job List: aged, high-value still-open permits with no follow-on ($1.99)"
+      "description": "Find aged, high-value Minneapolis permits still open 14+ days and worth $25,000+ with no follow-on permit at the address; stalled means no follow-on movement in the registry, not that a job is abandoned. Frozen registry snapshot, data as of 2026-11-20."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/supplier-demand",
@@ -317,7 +317,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Supplier Demand Board: contractor permit-demand leaderboard ($4.99)"
+      "description": "See which Minneapolis contractors are generating permit demand, for building suppliers and distributors: contractors ranked by permitted value with trades pulled, top work areas and still-open counts. Registry coverage 2026-10-25 to 2026-11-20; frozen snapshot."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/license-lapse",
@@ -329,7 +329,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "MN License-Lapse Summary: baseline counts by type/status + 30/60/90-day expirations ($1.99)"
+      "description": "Size upcoming Minnesota license expirations: counts of all 282,332 MN DLI license records by type and status, plus licenses expiring in the next 30, 60 and 90 days. Baseline snapshot as of 2026-11-22; no lapse diff included yet."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/tx-elevator-expiry",
@@ -341,7 +341,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "TX Elevator Certificate Expiry Summary: units expiring in 30/60/90-day windows ($0.99)"
+      "description": "Size upcoming Texas elevator certificate expirations: counts of all 75,274 TX TDLR elevator and escalator units expiring within 30, 60 and 90 days or already expired, by equipment type. Snapshot as of 2026-11-22."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/ca-liquor-status",
@@ -353,7 +353,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "CA Liquor Licence Status Summary: counts by status + 30/60/90-day expirations ($1.99)"
+      "description": "Size California liquor license status and upcoming expirations: counts of all 129,468 CA ABC license records by status, plus expirations in the next 30, 60 and 90 days by status. Snapshot as of 2026-11-22."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/fmcsa-pending-cancellations",
@@ -365,7 +365,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FMCSA Pending Insurance Cancellations: live future-cancellation count + 25 soonest ($4.99)"
+      "description": "Find motor carriers whose FMCSA insurance is scheduled to cancel: count of pending future cancellations by 30, 60 and 90 day window, plus the 25 soonest with docket, USDOT, insurer and effective date. Snapshot as of 2026-11-22."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor/history",
@@ -377,7 +377,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Dated contractor license/insurance/bond/score changes ($0.50)"
+      "description": "See whether a Washington or Minnesota contractor's license, insurance or bond has changed over time: dated changes to license status, suspension or enforcement, liability insurance, bond and risk score from daily snapshots of official records."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/watchlist",
@@ -389,7 +389,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Create a contractor watchlist ($0.50 per contractor)"
+      "description": "Start monitoring contractors you rely on: create a watchlist with its first WA or MN contractor and get a watchlist id, a secret token shown once, and a baseline snapshot; the contractor is then snapshotted daily."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/watchlist/add",
@@ -401,7 +401,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Add a contractor to a watchlist ($0.50)"
+      "description": "Monitor one more contractor: add one WA or MN contractor to an existing watchlist (up to 200) using its id and token."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/watchlist/changes",
@@ -413,7 +413,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Watchlist changes since a date ($0.10)"
+      "description": "Find out what changed for the contractors you monitor: license, suspension, insurance, bond and risk-band changes for every contractor on a watchlist since a date, with alert flags and current status."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/v1/audio/speech",
@@ -425,7 +425,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTvoice Speech (text-to-speech)"
+      "description": "Turn text into speech audio: convert up to 1,000 characters of text into base64-encoded speech audio with the open MeloTTS model."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/v1/audio/transcriptions",
@@ -437,7 +437,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTvoice Transcription (speech-to-text)"
+      "description": "Transcribe speech to text: transcribe a base64 audio file (up to 4 MB, mp3/wav/m4a) with open Whisper large-v3-turbo and get the text, detected language and timed segments."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/v1/images/generations",
@@ -449,7 +449,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTvoice Image"
+      "description": "Generate an image from a text prompt: create a 1024x1024 JPEG, returned as base64, with the open FLUX.1 [schnell] model."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/v1/chat/completions",
@@ -461,7 +461,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTinfer"
+      "description": "Get an OpenAI-compatible chat completion from the open-weight gpt-oss-20b model: up to 16,000 input characters and 2,048 output tokens per request; no streaming."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/report/business",
@@ -473,7 +473,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "One-call MN/WA contractor due-diligence report ($2.00)"
+      "description": "Decide whether to hire, pay or bond a Minnesota or Washington contractor: one due-diligence report with a clear/review/decline verdict, license status, enforcement or suspension, WA insurance and bond, permit activity, trust and risk scores, red flags and sources."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/services/evidence-pack",
@@ -485,7 +485,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Evidence Pack: dated public-records evidence for one subject ($39)"
+      "description": "Assemble dated public-records evidence for one business or contractor: its MN DLI license records, Minneapolis permit history with recent jobs, and trust score and flags, with sources and as-of freshness for each, as structured JSON."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/services/quick-check",
@@ -497,7 +497,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Quick Check: claim-by-claim verification of one subject ($350)"
+      "description": "Verify claims about one business or contractor, claim by claim: license on file, license active and current, enforcement actions, permit activity in the last 12 months, and name consistency, each reported as true, needs attention or missing, with evidence."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/services/readiness-review",
@@ -509,7 +509,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Readiness Review: ready / exposed / prioritized fixes for one subject ($750)"
+      "description": "Review one business or contractor's readiness against public records: what is ready, what is exposed, and the exact fixes in priority order, covering license standing and expiry, enforcement exposure, permit activity and identity consistency, each fix with evidence."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/services/fix-sprint",
@@ -521,7 +521,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Fix Sprint: execution pack with work orders and verification checks ($1,500)"
+      "description": "Turn one business or contractor's readiness fixes into an execution pack: each fix as a numbered work order with step-by-step actions and the read-back check that verifies it, plus the current listing record and renewal deadlines; filings on third-party systems are done by the buyer."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/report",
@@ -533,7 +533,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH Agentic Commerce Report"
+      "description": "Get this week's Minneapolis construction market in one call: last 7 days of city construction permits by trade (count, total and median job value), value bands, top contractors and neighborhoods; no input needed."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/analyze",
@@ -545,7 +545,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH Custom Analysis"
+      "description": "Ask a plain-English question about Minneapolis permits or a contractor and get a computed answer: e.g. roofing permits in the last 30 days, a named contractor check, or x402 API pricing; returns a written answer plus the numbers behind it."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/leads/bulk",
@@ -557,7 +557,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Metro Permit Leads bulk: up to 500 live permits (11 cities, US/Canada/Australia) for $1.00"
+      "description": "Build a prospect list of construction jobs in one call: up to 500 live building permits from the same 11 cities and filters as /leads, with permit number, date, value, scope, address, location and contractor."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor/batch",
@@ -569,7 +569,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Contractor permit history for up to 10 names, GET variant ($1.00)"
+      "description": "Check up to 10 Minneapolis contractors' permit activity at once (GET, names in query string): for each name, permit count, total declared job value by trade, last permit date, 10 most recent permits and MN DLI residential license status."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor/batch",
@@ -581,7 +581,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Contractor permit history for up to 10 names ($1.00)"
+      "description": "Check up to 10 Minneapolis contractors' permit activity at once (POST, JSON body with names): for each name, permit count, total declared job value by trade, last permit date, 10 most recent permits and MN DLI residential license status."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/audit/batch",
@@ -593,7 +593,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Website & local presence audit for up to 10 URLs, GET variant ($0.75)"
+      "description": "Audit up to 10 local business websites at once (GET, URLs in query string): each site fetched live gets a 0-100 score, issue list and checks for HTTPS, speed, metadata, mobile, LocalBusiness schema, tap-to-call, Maps link, sitemap and security headers."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/audit/batch",
@@ -605,7 +605,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Website & local presence audit for up to 10 URLs ($0.75)"
+      "description": "Audit up to 10 local business websites at once (POST, JSON body with URLs): each site fetched live gets a 0-100 score, issue list and checks for HTTPS, speed, metadata, mobile, LocalBusiness schema, tap-to-call, Maps link, sitemap and security headers."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/contractor/verify",
@@ -617,7 +617,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "Minnesota contractor check: DLI license + Minneapolis permit history"
+      "description": "Verify a Minnesota contractor before hiring or partnering: look up by business name and get its MN DLI residential license (number, status, active flag, expiration, enforcement flag) plus its Minneapolis permit history (count, job value by trade, last permit, recent jobs)."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/trust/contractor",
@@ -629,7 +629,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTtrust: 0-100 contractor trust score with explanation, license, permits, red flags ($0.20)"
+      "description": "Decide whether to hire or pay a contractor: get a 0-100 trust score from public records with a point-by-point explanation, by business name or MN license number, including MN DLI license status, 24-month permit history by trade and red flags."
     },
     {
       "url": "https://flinttech-x402.f1intt3ch.workers.dev/premium",
@@ -641,7 +641,7 @@
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x328c4Dbb5B9E0811835E7d8c58295857b4F7f7E5",
-      "description": "FLINTTECH premium content"
+      "description": "Test that your agent can pay an x402 endpoint end to end for one cent: no input; returns a small JSON confirmation with the server time, to check wallet, USDC on Base and client setup before calling a paid data route. Returns no data."
     }
   ]
 }
